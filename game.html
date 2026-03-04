@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Coin Flip Guessing Game</title>
+    <link rel="stylesheet" href="game.css">
+</head>
+<body>
+
+    <div class="game-container">
+        <h1>Heads or Tails?</h1>
+        <p>Make your choice to flip the coin:</p>
+        
+        <div class="buttons">
+            <button onclick="playGame('Heads')">Heads</button>
+            <button onclick="playGame('Tails')">Tails</button>
+        </div>
+
+        <h2 id="display-result">Waiting for your guess...</h2>
+        <p id="message"></p>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
